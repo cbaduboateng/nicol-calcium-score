@@ -1,5 +1,172 @@
 {
- "scanned_at_utc": "2026-12-01 03:12",
- "n_quoted": 0,
- "rows": []
+ "scanned_at_utc": "2026-12-02 11:19",
+ "n_quoted": 46,
+ "rows": [
+  {
+   "ticker": "MNTS",
+   "gap_pct": -14.73,
+   "premarket_price": 2.2,
+   "prev_close": 2.58,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "KITT",
+   "gap_pct": 12.59,
+   "premarket_price": 0.8791,
+   "prev_close": 0.7808,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "SNAP",
+   "gap_pct": 10.09,
+   "premarket_price": 5.89,
+   "prev_close": 5.35,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 4,
+   "news_tags": [
+    "upgrade"
+   ]
+  },
+  {
+   "ticker": "SLNH",
+   "gap_pct": 9.91,
+   "premarket_price": 0.355,
+   "prev_close": 0.323,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "RGTI",
+   "gap_pct": 6.96,
+   "premarket_price": 9.53,
+   "prev_close": 8.91,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 2,
+   "news_tags": []
+  },
+  {
+   "ticker": "ARQQ",
+   "gap_pct": -6.12,
+   "premarket_price": 15.34,
+   "prev_close": 16.34,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "USO",
+   "gap_pct": 6.1,
+   "premarket_price": 145.86,
+   "prev_close": 137.47,
+   "is_holding": false,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "SRXH",
+   "gap_pct": 4.77,
+   "premarket_price": 0.789,
+   "prev_close": 0.7531,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "DDD",
+   "gap_pct": 4.73,
+   "premarket_price": 1.55,
+   "prev_close": 1.48,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "SBET",
+   "gap_pct": 4.1,
+   "premarket_price": 4.82,
+   "prev_close": 4.63,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 1,
+   "news_tags": []
+  },
+  {
+   "ticker": "XOP",
+   "gap_pct": 3.11,
+   "premarket_price": 177.34,
+   "prev_close": 171.99,
+   "is_holding": false,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "SPCX",
+   "gap_pct": -1.9,
+   "premarket_price": 135.3,
+   "prev_close": 137.92,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 10,
+   "news_tags": [
+    "M&A"
+   ]
+  },
+  {
+   "ticker": "FIG",
+   "gap_pct": 1.82,
+   "premarket_price": 17.38,
+   "prev_close": 17.07,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "NOW",
+   "gap_pct": -0.58,
+   "premarket_price": 90.15,
+   "prev_close": 90.68,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 1,
+   "news_tags": []
+  },
+  {
+   "ticker": "IREN",
+   "gap_pct": 0.54,
+   "premarket_price": 14.97,
+   "prev_close": 14.89,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 7,
+   "news_tags": [
+    "contract"
+   ]
+  },
+  {
+   "ticker": "JKS",
+   "gap_pct": -0.26,
+   "premarket_price": 7.54,
+   "prev_close": 7.56,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  }
+ ]
 }
