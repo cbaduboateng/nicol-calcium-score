@@ -1660,6 +1660,16 @@
     "why_it_matters": ""
   },
   "BIOL": null,
+  "BIP": {
+    "cap": "large",
+    "exchange": "NYSE",
+    "market_cap_usd": 53327785984.0,
+    "name": "Brookfield Infrastructure Partners Inc.",
+    "sector": "Utilities - Diversified",
+    "summary": "",
+    "ticker": "BIP",
+    "why_it_matters": ""
+  },
   "BIPC": null,
   "BIRD": {
     "cap": "micro",
@@ -12158,6 +12168,16 @@
     "ticker": "NKTX",
     "why_it_matters": ""
   },
+  "NLST": {
+    "cap": "small",
+    "exchange": "NASDAQ",
+    "market_cap_usd": 1866480128.0,
+    "name": "Netlist, Inc.",
+    "sector": "Electronics & Computer Distribution",
+    "summary": "",
+    "ticker": "NLST",
+    "why_it_matters": ""
+  },
   "NLY": null,
   "NMAD": {
     "cap": "micro",
@@ -13129,6 +13149,16 @@
     "ticker": "OMEX",
     "why_it_matters": ""
   },
+  "OMSW": {
+    "cap": "micro",
+    "exchange": "NASDAQ",
+    "market_cap_usd": 54052948.0,
+    "name": "Ohmyswift Limited",
+    "sector": "Advertising Agencies",
+    "summary": "",
+    "ticker": "OMSW",
+    "why_it_matters": ""
+  },
   "ONB": {
     "cap": "large",
     "exchange": "NASDAQ",
@@ -13276,6 +13306,16 @@
     "sector": "Information Technology Services",
     "summary": "",
     "ticker": "OPNW",
+    "why_it_matters": ""
+  },
+  "OPRA": {
+    "cap": "small",
+    "exchange": "NASDAQ",
+    "market_cap_usd": 1152964736.0,
+    "name": "Opera Limited",
+    "sector": "Internet Content & Information",
+    "summary": "",
+    "ticker": "OPRA",
     "why_it_matters": ""
   },
   "OPRT": {
@@ -18252,6 +18292,16 @@
     "ticker": "TSE:HUT",
     "why_it_matters": ""
   },
+  "TSGB": {
+    "cap": "micro",
+    "exchange": "NASDAQ",
+    "market_cap_usd": 3135808.0,
+    "name": "Treasure Global Inc.",
+    "sector": "Software - Application",
+    "summary": "",
+    "ticker": "TSGB",
+    "why_it_matters": ""
+  },
   "TSHA": {
     "cap": "small",
     "exchange": "NASDAQ",
@@ -19869,5 +19919,15 @@
   },
   "ZYBT": null,
   "ZYME": null,
+  "ZYMX": {
+    "cap": "micro",
+    "exchange": "NASDAQ",
+    "market_cap_usd": 22930052.0,
+    "name": "JBDI Holdings Limited",
+    "sector": "Specialty Retail",
+    "summary": "",
+    "ticker": "ZYMX",
+    "why_it_matters": ""
+  },
   "ZYXI": null
 }
