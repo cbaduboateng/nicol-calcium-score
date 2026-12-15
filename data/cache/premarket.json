@@ -1,5 +1,128 @@
 {
- "scanned_at_utc": "2026-12-12 06:10",
- "n_quoted": 0,
- "rows": []
+ "scanned_at_utc": "2026-12-15 10:20",
+ "n_quoted": 38,
+ "rows": [
+  {
+   "ticker": "SLNH",
+   "gap_pct": 11.65,
+   "premarket_price": 0.32,
+   "prev_close": 0.2866,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "SRXH",
+   "gap_pct": -7.22,
+   "premarket_price": 0.63,
+   "prev_close": 0.679,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "SBET",
+   "gap_pct": -5.26,
+   "premarket_price": 3.96,
+   "prev_close": 4.18,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "FIG",
+   "gap_pct": -4.11,
+   "premarket_price": 14.94,
+   "prev_close": 15.58,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "NOW",
+   "gap_pct": 3.83,
+   "premarket_price": 78.44,
+   "prev_close": 75.55,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 6,
+   "news_tags": []
+  },
+  {
+   "ticker": "EEM",
+   "gap_pct": -3.75,
+   "premarket_price": 55.15,
+   "prev_close": 57.3,
+   "is_holding": false,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "IREN",
+   "gap_pct": -3.57,
+   "premarket_price": 11.63,
+   "prev_close": 12.06,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 3,
+   "news_tags": []
+  },
+  {
+   "ticker": "DDD",
+   "gap_pct": -2.4,
+   "premarket_price": 1.22,
+   "prev_close": 1.25,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "RGTI",
+   "gap_pct": -2.34,
+   "premarket_price": 10.03,
+   "prev_close": 10.27,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 2,
+   "news_tags": []
+  },
+  {
+   "ticker": "SNAP",
+   "gap_pct": 1.66,
+   "premarket_price": 5.5,
+   "prev_close": 5.41,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  },
+  {
+   "ticker": "SPCX",
+   "gap_pct": 0.67,
+   "premarket_price": 145.73,
+   "prev_close": 144.76,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 10,
+   "news_tags": [
+    "earnings"
+   ]
+  },
+  {
+   "ticker": "IIPR",
+   "gap_pct": 0.11,
+   "premarket_price": 45.26,
+   "prev_close": 45.21,
+   "is_holding": true,
+   "is_gem": false,
+   "news_count": 0,
+   "news_tags": []
+  }
+ ]
 }
