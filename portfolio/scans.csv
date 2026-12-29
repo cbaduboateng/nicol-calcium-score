@@ -1,5 +1,4 @@
 scanned_at_utc,n_curated_gems,n_explorer_gems,pick,best_score,verdict,gems,gem_mentions
-2026-08-07 00:21,5,5,MTCH,0.656,pick: MTCH,,
 2026-08-07 15:34,5,5,AQB,0.561,pick: AQB,AQB MTCH AMS:AVTX ORCL FIG ATOM CLNN SLNH CNVS POET,
 2026-08-07 19:26,5,5,AQB,0.561,pick: AQB,AQB MTCH AMS:AVTX ORCL FIG ATOM CLNN SLNH CNVS POET,
 2026-08-09 20:31,5,5,AQB,0.570,pick: AQB,AQB MTCH EONR BAYRY AMS:AVTX ATOM CLNN SLNH CNVS LFVN,
@@ -199,3 +198,4 @@ scanned_at_utc,n_curated_gems,n_explorer_gems,pick,best_score,verdict,gems,gem_m
 2026-12-28 23:57,2,3,,0.399,best adjusted score 0.40 (JD) is below the 0.50 conviction floor,JD LON:THG ATOM POET MRAM,JD:6 LON:THG:0 ATOM:0 POET:0 MRAM:0
 2026-12-29 02:00,2,3,,0.399,best adjusted score 0.40 (JD) is below the 0.50 conviction floor,JD LON:THG ATOM POET MRAM,JD:6 LON:THG:0 ATOM:0 POET:0 MRAM:0
 2026-12-29 21:33,2,3,,0.476,best adjusted score 0.48 (JD) is below the 0.50 conviction floor,JD LON:THG ATOM POET MRAM,JD:2 LON:THG:0 ATOM:0 POET:0 MRAM:0
+2026-12-29 23:49,2,3,,0.476,best adjusted score 0.48 (JD) is below the 0.50 conviction floor,JD LON:THG ATOM POET MRAM,JD:0 LON:THG:0 ATOM:0 POET:0 MRAM:0
